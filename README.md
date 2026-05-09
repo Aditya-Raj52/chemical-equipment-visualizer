@@ -1,4 +1,4 @@
-<img width="1275" height="818" alt="image" src="https://github.com/user-attachments/assets/57cef935-37f8-4b3c-910e-da80301dbda9" /># 🧪 Chemical Equipment Parameter Visualizer
+# 🧪 Chemical Equipment Parameter Visualizer
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![Django](https://img.shields.io/badge/Django-4.2.7-green.svg)](https://www.djangoproject.com/)
