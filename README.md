@@ -1,4 +1,4 @@
-# 🧪 Chemical Equipment Parameter Visualizer
+<img width="1275" height="818" alt="image" src="https://github.com/user-attachments/assets/57cef935-37f8-4b3c-910e-da80301dbda9" /># 🧪 Chemical Equipment Parameter Visualizer
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![Django](https://img.shields.io/badge/Django-4.2.7-green.svg)](https://www.djangoproject.com/)
@@ -8,7 +8,6 @@
 
 A powerful hybrid web and desktop application for analyzing and visualizing chemical equipment parameters. Upload CSV files containing equipment data and get instant insights through interactive charts, statistics, and data tables.
 
-![Project Banner](https://via.placeholder.com/1200x400/4F46E5/FFFFFF?text=Chemical+Equipment+Visualizer)
 
 ## ✨ Features
 
@@ -21,13 +20,6 @@ A powerful hybrid web and desktop application for analyzing and visualizing chem
 - 📱 **Responsive Design**: Modern UI that works on all screen sizes
 - ⚡ **Fast Performance**: Pandas-powered data processing
 
-## 🎬 Demo
-
-### Web Application
-![Web Demo](https://via.placeholder.com/800x500/6366F1/FFFFFF?text=Web+Application+Demo)
-
-### Desktop Application
-![Desktop Demo](https://via.placeholder.com/800x500/10B981/FFFFFF?text=Desktop+Application+Demo)
 
 ## 🏗️ Architecture
 
@@ -426,7 +418,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Authors
 
-- **Your Name** - *Initial work* - [YourGitHub](https://github.com/yourusername)
+- **Aditya Raj** - *Initial work* - [YourGitHub](https://github.com/yourusername)
 
 See also the list of [contributors](https://github.com/yourusername/chemical-equipment-visualizer/contributors) who participated in this project.
 
